@@ -1,0 +1,13 @@
+:root { color-scheme: light dark; --acento: #245edc; --texto: #222; --secundario: #555; --fondo: #fff; }
+@media (prefers-color-scheme: dark) { :root { --acento: #8fb5ff; --texto: #e6e6e6; --secundario: #a8a8a8; --fondo: #1e1e1e; } }
+body { margin: 0; background: var(--fondo); color: var(--texto); font: 17px/1.6 system-ui, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 32px 20px 48px; }
+h1 { font-size: 28px; margin: 0 0 4px; }
+h2 { font-size: 19px; margin: 28px 0 6px; }
+p { margin: 0 0 12px; }
+a { color: var(--acento); }
+.fecha, .pie { color: var(--secundario); font-size: 15px; }
+.idioma { float: right; font-size: 15px; }
+.marca { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; }
+.marca img { width: 56px; height: 56px; }
+footer { margin-top: 40px; border-top: 1px solid #8884; padding-top: 12px; }
