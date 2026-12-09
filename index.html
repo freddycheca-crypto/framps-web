@@ -3,31 +3,145 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FRAMPS</title>
+<title>FRAMPS | Decisiones de mantenimiento con datos</title>
+<meta name="description" content="Herramientas de confiabilidad para mantenimiento que caben en el teléfono, y los métodos explicados en lenguaje claro. Primera herramienta: Failtime, análisis Weibull.">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate" hreflang="en" href="https://framps.app/en/">
 <link rel="stylesheet" href="/estilo.css">
 </head>
-<body>
+<body id="inicio">
+
+<header class="barra">
+<div class="dentro">
+<a class="logo" href="/"><img src="/logo.svg" alt="">FRAMPS</a>
+<nav>
+<a href="/">Inicio</a>
+<a href="#failtime">Failtime</a>
+<a href="/articulos/">Artículos</a>
+<a href="#contacto">Contacto</a>
+</nav>
+<div class="idiomas"><span>ES</span><a href="/en/" hreflang="en">EN</a></div>
+</div>
+</header>
+
 <main>
-<h1>FRAMPS</h1>
-<p>Herramientas de confiabilidad para ingenieros de mantenimiento.</p>
 
-<div class="marca">
-<img src="/favicon.svg" alt="">
+<section class="portada">
+<h1>Decisiones de mantenimiento con datos, <em>no por costumbre</em></h1>
+<p>Herramientas de confiabilidad que caben en el teléfono, y los métodos explicados en lenguaje claro.</p>
+<a class="boton" href="#failtime">Conoce Failtime</a>
+<a class="boton secundario" href="/articulos/">Leer artículos</a>
+</section>
+
+<section class="ventana" id="mision">
+<h2>Misión</h2>
+<div class="contenido">
+<p>Los métodos de confiabilidad (Weibull, Crow-AMSAA, diagramas de bloques, modelos RAM) llevan décadas probados, pero en muchas plantas siguen encerrados en software caro o en manos de pocos especialistas. El resultado es conocido: se reemplazan piezas por costumbre, se compran repuestos por intuición y los presupuestos de mantenimiento se discuten sin números.</p>
+<p>FRAMPS quiere cambiar eso de dos maneras: haciendo herramientas que se usen en el campo, en el teléfono y con los datos que el equipo de mantenimiento ya tiene, y divulgando cómo funcionan, para que quien las use entienda qué hay detrás de cada número y pueda defenderlo frente a su equipo.</p>
+</div>
+</section>
+
+<section class="ventana" id="confiabilidad">
+<h2>Para qué sirve la confiabilidad</h2>
+<div class="contenido">
+<p class="intro">Cada equipo de una planta es una inversión, y la confiabilidad busca que esa inversión rinda más: menos fallas, menos paradas no planificadas y más años de servicio por cada dólar gastado en mantenimiento. En el día a día, eso se traduce en:</p>
+<div class="beneficios">
+<div class="beneficio"><span class="pilar">Negocio y gestión</span><h3>El costo de mantener, en su justa medida</h3><p>Saber qué componentes conviene reemplazar antes y cuáles dejar trabajar baja el costo de mantenimiento frente al valor de los activos, y deja en bodega los repuestos que de verdad hacen falta.</p></div>
+<div class="beneficio"><span class="pilar">Confiabilidad del proceso</span><h3>Más tiempo produciendo</h3><p>Entender cómo la falla de un equipo afecta a la planta completa muestra dónde una redundancia o un cambio de estrategia sube la disponibilidad.</p></div>
+<div class="beneficio"><span class="pilar">Confiabilidad de equipos</span><h3>Evaluar con datos y justificar con números</h3><p>Distinguir desgaste, azar y fallas tempranas dice qué estrategia corresponde a cada equipo y con qué intervalo, y deja un argumento cuantitativo para defender el plan.</p></div>
+<div class="beneficio"><span class="pilar">Organización y liderazgo</span><h3>Decisiones que se pueden defender</h3><p>Un equipo que entiende sus números discute mejor con operaciones y con gerencia, y aprende de cada falla.</p></div>
+<div class="beneficio"><span class="pilar">Gestión del trabajo</span><h3>Menos urgencias</h3><p>Preventivos con intervalos que tienen sentido dejan más trabajo planificado y menos correctivo de emergencia.</p></div>
+</div>
+</div>
+</section>
+
+<section class="ventana" id="ruta">
+<h2>Hoja de ruta</h2>
+<div class="contenido">
+<ol class="ruta">
+<li class="actual">
+<svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="8" class="i-fondo"/><path d="M10 12v26h28M10 31h28M10 24h28M10 17h28M17 12v26M24 12v26M31 12v26" class="i-reja"/><line x1="11" y1="36" x2="37" y2="13" class="i-linea"/><circle cx="15" cy="33" r="2.4" class="i-punto"/><circle cx="21" cy="26" r="2.4" class="i-punto"/><circle cx="27" cy="22.5" r="2.4" class="i-punto"/><circle cx="33" cy="16" r="2.4" class="i-punto"/></svg>
+<div><h3>Failtime: análisis Weibull <span class="estado">En prueba</span></h3>
+<p>Para componentes que se reemplazan al fallar: rodamientos, sellos, válvulas, tarjetas. Con el historial de horas de falla y suspensiones, calcula β y η y estima el riesgo de falla según la edad.</p></div></li>
+<li>
+<svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="8" class="i-fondo"/><path d="M10 12v26h28" class="i-eje"/><path d="M11 36 C 20 32, 27 24, 37 12" class="i-linea"/><circle cx="14" cy="34.5" r="2.2" class="i-punto"/><circle cx="20" cy="31" r="2.2" class="i-punto"/><circle cx="25" cy="26.5" r="2.2" class="i-punto"/><circle cx="29.5" cy="21.5" r="2.2" class="i-punto"/><circle cx="33.5" cy="16.5" r="2.2" class="i-punto"/></svg>
+<div><h3>Crow-AMSAA para equipos reparables <span class="estado">Siguiente</span></h3>
+<p>Para bombas, compresores y equipos que se reparan y vuelven a operar. Muestra si las fallas se están volviendo más o menos frecuentes con el tiempo. Llegará como actualización de Failtime.</p></div></li>
+<li>
+<svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="8" class="i-fondo"/><path d="M6 24h5M19 24h4v-8h3M23 24v8h3M34 16h3v8M34 32h3v-8M37 24h5" class="i-eje"/><rect x="11" y="19" width="8" height="10" rx="1.5" class="i-bloque"/><rect x="26" y="11" width="8" height="10" rx="1.5" class="i-bloque n"/><rect x="26" y="27" width="8" height="10" rx="1.5" class="i-bloque n"/></svg>
+<div><h3>Diagramas de bloques de confiabilidad (RBD) <span class="estado">Planificado</span></h3>
+<p>Para pasar del equipo al sistema: cómo se combinan equipos en serie, en paralelo y con respaldo, y qué disponibilidad resulta de esa configuración.</p></div></li>
+<li class="meta">
+<svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="8" class="i-fondo"/><path d="M10 32 A 14 14 0 0 1 38 32" class="i-eje gruesa"/><path d="M30.5 20.5 A 14 14 0 0 1 38 32" class="i-linea gruesa"/><line x1="24" y1="32" x2="32" y2="22" class="i-aguja"/><circle cx="24" cy="32" r="2.6" class="i-punto"/><path d="M12 38h24" class="i-eje"/></svg>
+<div><h3>Programa RAM <span class="estado">La meta</span></h3>
+<p>Software para modelar la confiabilidad, disponibilidad y mantenibilidad de cualquier planta o instalación: se arma el sistema con sus equipos, sus modos de falla y sus tiempos de reparación, y el programa estima la disponibilidad, la producción que se pierde y dónde conviene invertir para mejorarla.</p></div></li>
+</ol>
+</div>
+</section>
+
+<section class="ventana" id="failtime">
+<h2>Failtime</h2>
+<div class="contenido producto">
+<img src="/failtime.svg" alt="Ícono de Failtime">
 <div>
-<h2 style="margin:0">Failtime</h2>
-<p style="margin:0">Análisis Weibull y riesgo de falla según la edad, en el teléfono y sin conexión. Disponible próximamente en Google Play.</p>
+<p>Failtime usa el análisis de Weibull para caracterizar el comportamiento de falla de elementos no reparables: con el historial de fallas y de piezas que se retiraron sin fallar, dice si el componente falla por desgaste, al azar o por fallas tempranas, y estima el riesgo de falla según su edad.</p>
+<ul>
+<li>Ajuste Weibull por MRR y MLE, con suspensiones.</li>
+<li>Papel Weibull e interpretación de β.</li>
+<li>Riesgo de falla en una ventana de tiempo según la edad actual.</li>
+<li>Vida remanente P50 y P90, B10 y MTTF.</li>
+<li>En español e inglés, sin cuenta y sin envío de datos.</li>
+</ul>
+<p>Los cálculos se verificaron con casos de referencia antes de publicar la app.</p>
+
+<div class="demo" id="demo">
+<h3>Pruébalo con 4 fallas</h3>
+<p class="fecha">Escribe las horas de operación a las que fallaron cuatro componentes iguales. El ejemplo calcula β y η por regresión de rangos medianos. La app hace mucho más: suspensiones, MLE, riesgo según la edad y vida remanente.</p>
+<form id="demo-form" novalidate>
+<div class="demo-entradas">
+<label>Falla 1<input type="number" inputmode="numeric" min="1" step="1" value="850"></label>
+<label>Falla 2<input type="number" inputmode="numeric" min="1" step="1" value="1400"></label>
+<label>Falla 3<input type="number" inputmode="numeric" min="1" step="1" value="1950"></label>
+<label>Falla 4<input type="number" inputmode="numeric" min="1" step="1" value="2600"></label>
 </div>
+<button type="submit" class="boton secundario">Calcular</button>
+</form>
+<div class="demo-salida">
+<div class="demo-resultados">
+<div class="dato"><span>β (forma)</span><strong id="demo-beta">–</strong></div>
+<div class="dato"><span>η (vida característica)</span><strong id="demo-eta">–</strong></div>
+<p id="demo-lectura" class="demo-lectura"></p>
+</div>
+<svg id="demo-grafico" class="demo-grafico" viewBox="0 0 320 220" role="img" aria-label="Papel Weibull con las cuatro fallas y la recta ajustada"></svg>
+</div>
+<p id="demo-error" class="demo-error" role="alert"></p>
 </div>
 
-<p>Failtime calcula β y η por MRR y MLE con suspensiones, dibuja el papel Weibull y estima la probabilidad de falla en una ventana, la vida remanente P50 y P90, el B10 y el MTTF. Todo se calcula en el teléfono: la app no pide cuenta ni envía datos.</p>
+<p><a class="boton" href="mailto:contacto@framps.app?subject=Av%C3%ADsame%20cuando%20salga%20Failtime&amp;body=Hola%2C%20quiero%20que%20me%20avisen%20cuando%20Failtime%20est%C3%A9%20disponible%20en%20Google%20Play.">Avísame cuando salga</a></p>
+<p class="fecha">Próximamente en Google Play para Android.</p>
+</div>
+</div>
+</section>
 
+<section class="ventana" id="nosotros">
+<h2>Quién está detrás</h2>
+<div class="contenido">
+<p>Detrás de FRAMPS hay un ingeniero con 15 años de experiencia en la industria del petróleo y gas, en mantenimiento y confiabilidad, con trabajo de campo y una maestría en ciencia de datos. Por eso las herramientas de FRAMPS están pensadas para los datos que de verdad existen en una planta: historiales incompletos, equipos que se retiraron sin fallar y pocas fallas registradas.</p>
+</div>
+</section>
+
+<section class="ventana" id="contacto">
 <h2>Contacto</h2>
-<p><a href="mailto:contacto@framps.app">contacto@framps.app</a></p>
+<div class="contenido">
+<p>Preguntas, sugerencias o un caso que quieras analizar: <a href="mailto:contacto@framps.app">contacto@framps.app</a></p>
+</div>
+</section>
 
-<footer class="pie">
-<a href="/privacidad/">Política de privacidad</a> · <a href="/privacy/">Privacy policy</a>
-</footer>
 </main>
+
+<footer>
+FRAMPS · <a href="/privacidad/">Política de privacidad</a> · <a href="/privacy/">Privacy policy</a>
+</footer>
+<script src="/demo.js" defer></script>
 </body>
 </html>

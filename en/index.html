@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FRAMPS | Maintenance decisions based on data</title>
+<meta name="description" content="Reliability tools for maintenance that fit on your phone, and the methods explained in plain language. First tool: Failtime, Weibull analysis.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate" hreflang="es" href="https://framps.app/">
+<link rel="stylesheet" href="/estilo.css">
+</head>
+<body id="inicio">
+
+<header class="barra">
+<div class="dentro">
+<a class="logo" href="/en/"><img src="/logo.svg" alt="">FRAMPS</a>
+<nav>
+<a href="/en/">Home</a>
+<a href="#failtime">Failtime</a>
+<a href="/en/articles/">Articles</a>
+<a href="#contacto">Contact</a>
+</nav>
+<div class="idiomas"><a href="/" hreflang="es">ES</a><span>EN</span></div>
+</div>
+</header>
+
+<main>
+
+<section class="portada">
+<h1>Maintenance decisions based on data, <em>not on habit</em></h1>
+<p>Reliability tools that fit on your phone, and the methods explained in plain language.</p>
+<a class="boton" href="#failtime">Meet Failtime</a>
+<a class="boton secundario" href="/en/articles/">Read articles</a>
+</section>
+
+<section class="ventana" id="mision">
+<h2>Mission</h2>
+<div class="contenido">
+<p>Reliability methods (Weibull, Crow-AMSAA, block diagrams, RAM models) have been proven for decades, yet in many plants they are still locked inside expensive software or in the hands of a few specialists. The outcome is familiar: parts are replaced out of habit, spares are bought on gut feeling, and maintenance budgets are argued without numbers.</p>
+<p>FRAMPS wants to change that in two ways: by building tools that get used in the field, on the phone and with the data the maintenance team already has, and by explaining how they work, so that whoever uses them understands what is behind each number and can defend it in front of their team.</p>
+</div>
+</section>
+
+<section class="ventana" id="confiabilidad">
+<h2>What reliability is for</h2>
+<div class="contenido">
+<p class="intro">Every piece of equipment in a plant is an investment, and reliability aims to make that investment pay off: fewer failures, fewer unplanned shutdowns and more years of service for every dollar spent on maintenance. Day to day, that means:</p>
+<div class="beneficios">
+<div class="beneficio"><span class="pilar">Business and management</span><h3>Maintenance cost, at the right level</h3><p>Knowing which components are worth replacing early and which should be left to run lowers maintenance cost relative to asset value, and keeps in stock the spares that are actually needed.</p></div>
+<div class="beneficio"><span class="pilar">Process reliability</span><h3>More time producing</h3><p>Understanding how one equipment failure affects the whole plant shows where redundancy or a change of strategy raises availability.</p></div>
+<div class="beneficio"><span class="pilar">Equipment reliability</span><h3>Assess with data, justify with numbers</h3><p>Telling wear-out, random and early failures apart shows which strategy fits each piece of equipment and at what interval, and gives a quantitative case to defend the plan.</p></div>
+<div class="beneficio"><span class="pilar">Organization and leadership</span><h3>Decisions you can defend</h3><p>A team that understands its numbers argues better with operations and management, and learns from every failure.</p></div>
+<div class="beneficio"><span class="pilar">Work management</span><h3>Fewer emergencies</h3><p>Preventive tasks with intervals that make sense leave more planned work and less emergency corrective work.</p></div>
+</div>
+</div>
+</section>
+
+<section class="ventana" id="ruta">
+<h2>Roadmap</h2>
+<div class="contenido">
+<ol class="ruta">
+<li class="actual">
+<svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="8" class="i-fondo"/><path d="M10 12v26h28M10 31h28M10 24h28M10 17h28M17 12v26M24 12v26M31 12v26" class="i-reja"/><line x1="11" y1="36" x2="37" y2="13" class="i-linea"/><circle cx="15" cy="33" r="2.4" class="i-punto"/><circle cx="21" cy="26" r="2.4" class="i-punto"/><circle cx="27" cy="22.5" r="2.4" class="i-punto"/><circle cx="33" cy="16" r="2.4" class="i-punto"/></svg>
+<div><h3>Failtime: Weibull analysis <span class="estado">In testing</span></h3>
+<p>For components that are replaced when they fail: bearings, seals, valves, electronic cards. From the history of failure and suspension hours, it calculates β and η and estimates failure risk by age.</p></div></li>
+<li>
+<svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="8" class="i-fondo"/><path d="M10 12v26h28" class="i-eje"/><path d="M11 36 C 20 32, 27 24, 37 12" class="i-linea"/><circle cx="14" cy="34.5" r="2.2" class="i-punto"/><circle cx="20" cy="31" r="2.2" class="i-punto"/><circle cx="25" cy="26.5" r="2.2" class="i-punto"/><circle cx="29.5" cy="21.5" r="2.2" class="i-punto"/><circle cx="33.5" cy="16.5" r="2.2" class="i-punto"/></svg>
+<div><h3>Crow-AMSAA for repairable equipment <span class="estado">Next</span></h3>
+<p>For pumps, compressors and equipment that is repaired and returned to service. It shows whether failures are becoming more or less frequent over time. It will arrive as a Failtime update.</p></div></li>
+<li>
+<svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="8" class="i-fondo"/><path d="M6 24h5M19 24h4v-8h3M23 24v8h3M34 16h3v8M34 32h3v-8M37 24h5" class="i-eje"/><rect x="11" y="19" width="8" height="10" rx="1.5" class="i-bloque"/><rect x="26" y="11" width="8" height="10" rx="1.5" class="i-bloque n"/><rect x="26" y="27" width="8" height="10" rx="1.5" class="i-bloque n"/></svg>
+<div><h3>Reliability block diagrams (RBD) <span class="estado">Planned</span></h3>
+<p>To go from the equipment to the system: how equipment combines in series, in parallel and with backup, and what availability that configuration delivers.</p></div></li>
+<li class="meta">
+<svg class="icono" viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="8" class="i-fondo"/><path d="M10 32 A 14 14 0 0 1 38 32" class="i-eje gruesa"/><path d="M30.5 20.5 A 14 14 0 0 1 38 32" class="i-linea gruesa"/><line x1="24" y1="32" x2="32" y2="22" class="i-aguja"/><circle cx="24" cy="32" r="2.6" class="i-punto"/><path d="M12 38h24" class="i-eje"/></svg>
+<div><h3>RAM software <span class="estado">The goal</span></h3>
+<p>Software to model the reliability, availability and maintainability of any plant or facility: you build the system with its equipment, failure modes and repair times, and the program estimates availability, lost production and where it pays to invest to improve it.</p></div></li>
+</ol>
+</div>
+</section>
+
+<section class="ventana" id="failtime">
+<h2>Failtime</h2>
+<div class="contenido producto">
+<img src="/failtime.svg" alt="Failtime icon">
+<div>
+<p>Failtime uses Weibull analysis to characterize the failure behavior of non-repairable items: from the history of failures and of parts removed before failing, it tells whether the component fails from wear-out, at random or from early failures, and estimates the failure risk for its age.</p>
+<ul>
+<li>Weibull fitting by MRR and MLE, with suspensions.</li>
+<li>Weibull plot and β interpretation.</li>
+<li>Failure risk within a time window for the current age.</li>
+<li>Remaining life P50 and P90, B10 and MTTF.</li>
+<li>In English and Spanish, no account and no data sent.</li>
+</ul>
+<p>The calculations were checked against reference cases before the app was released.</p>
+
+<div class="demo" id="demo">
+<h3>Try it with 4 failures</h3>
+<p class="fecha">Enter the operating hours at which four identical components failed. The example calculates β and η by median rank regression. The app does much more: suspensions, MLE, risk by age and remaining life.</p>
+<form id="demo-form" novalidate>
+<div class="demo-entradas">
+<label>Failure 1<input type="number" inputmode="numeric" min="1" step="1" value="850"></label>
+<label>Failure 2<input type="number" inputmode="numeric" min="1" step="1" value="1400"></label>
+<label>Failure 3<input type="number" inputmode="numeric" min="1" step="1" value="1950"></label>
+<label>Failure 4<input type="number" inputmode="numeric" min="1" step="1" value="2600"></label>
+</div>
+<button type="submit" class="boton secundario">Calculate</button>
+</form>
+<div class="demo-salida">
+<div class="demo-resultados">
+<div class="dato"><span>β (shape)</span><strong id="demo-beta">–</strong></div>
+<div class="dato"><span>η (characteristic life)</span><strong id="demo-eta">–</strong></div>
+<p id="demo-lectura" class="demo-lectura"></p>
+</div>
+<svg id="demo-grafico" class="demo-grafico" viewBox="0 0 320 220" role="img" aria-label="Weibull plot with the four failures and the fitted line"></svg>
+</div>
+<p id="demo-error" class="demo-error" role="alert"></p>
+</div>
+
+<p><a class="boton" href="mailto:contacto@framps.app?subject=Notify%20me%20when%20Failtime%20launches&amp;body=Hi%2C%20please%20let%20me%20know%20when%20Failtime%20is%20available%20on%20Google%20Play.">Notify me at launch</a></p>
+<p class="fecha">Coming soon to Google Play for Android.</p>
+</div>
+</div>
+</section>
+
+<section class="ventana" id="nosotros">
+<h2>Who is behind it</h2>
+<div class="contenido">
+<p>Behind FRAMPS is an engineer with 15 years of experience in the oil and gas industry, in maintenance and reliability, with field work and a master's degree in data science. That is why FRAMPS tools are designed for the data that actually exists in a plant: incomplete histories, equipment removed before failing and few recorded failures.</p>
+</div>
+</section>
+
+<section class="ventana" id="contacto">
+<h2>Contact</h2>
+<div class="contenido">
+<p>Questions, suggestions or a case you would like to analyze: <a href="mailto:contacto@framps.app">contacto@framps.app</a></p>
+</div>
+</section>
+
+</main>
+
+<footer>
+FRAMPS · <a href="/privacy/">Privacy policy</a> · <a href="/privacidad/">Política de privacidad</a>
+</footer>
+<script src="/demo.js" defer></script>
+</body>
+</html>
