@@ -150,3 +150,10 @@ footer { max-width: 960px; margin: 0 auto; padding: 14px 16px 32px; border-top: 
 .legal > h1 { font-size: 30px; margin: 0 0 6px; }
 .legal > h2 { font-size: 19px; margin: 28px 0 6px; }
 .legal .ventana { margin-top: 18px; }
+
+/* Texto justificado con división silábica para evitar huecos grandes */
+.contenido p, .beneficio p, .ruta p, .producto li, .legal p, .demo p {
+  text-align: justify; -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 6 3 3;
+}
+.portada p, .demo-error { text-align: center; -webkit-hyphens: manual; hyphens: manual; }
+.demo-error { text-align: left; }
