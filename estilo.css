@@ -157,3 +157,8 @@ footer { max-width: 960px; margin: 0 auto; padding: 14px 16px 32px; border-top: 
 }
 .portada p, .demo-error { text-align: center; -webkit-hyphens: manual; hyphens: manual; }
 .demo-error { text-align: left; }
+
+/* Video de la portada */
+.con-video { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 24px; align-items: center; }
+.con-video video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 8px; border: 1px solid var(--borde); background: #DBE6FB; margin-bottom: 10px; }
+@media (max-width: 620px) { .con-video { grid-template-columns: minmax(0, 1fr); } .con-video video { max-width: 300px; margin: 0 auto; } }
